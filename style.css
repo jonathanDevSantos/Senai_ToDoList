@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.cartao{
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1{
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.formulario{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input{
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus{
+    border-color: #667eea;
+}
+
+#btnAdicionar{
+    background-color: #38a169;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2;
+}
+
+#btnAdicionar:hover{
+    background-color: #04833f;
+}
+
+ul{
+    list-style: none;
+
+}
+
+li{
+    background-color: #f8fafc;
+    margin-bottom: 10px;
+    padding: 12px 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #667eea;
+    animation: surgimento 1.9s ease;
+}
+
+@keyframes surgimento {
+    from { opacity: 0; transform: translateY(10px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+.btn-excluir{
+    background: #febebe;
+    color: #c53020;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.btn-excluir:hover{
+    background: #fc8181;
+    color: white;
+}
